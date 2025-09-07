@@ -200,12 +200,6 @@ This project was developed as part of a comprehensive cloud computing course, de
 
 This project is developed for educational purposes as part of CSCI 5410 - Cloud Computing course.
 
-## 👨‍💻 Author
-
-**AbdulBasith Mohammed**
-- GitHub: [@AbdulBasithMohammed](https://github.com/AbdulBasithMohammed)
-- Project: DALScooter - Serverless Bike Rental Platform
-
 ---
 
 *Built with ❤️ using AWS Serverless Architecture*
